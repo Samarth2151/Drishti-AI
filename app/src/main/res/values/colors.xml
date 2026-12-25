@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sky-Cyan & Slate palette -->
+    <color name="color_background">#F8FAFC</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_surface_highlight">#DCEEF9</color>
+    <color name="color_surface_blue">#EAF7FE</color>
+    <color name="color_surface_yellow">#FFF8DB</color>
+    <color name="color_surface_disabled">#E2E8F0</color>
+
+    <color name="color_primary">#005C85</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_primary_dark">#0B2A3F</color>
+    <color name="color_icon">#005C85</color>
+    <color name="color_accent">#38BDF8</color>
+    <color name="color_on_accent">#0B2A3F</color>
+    <color name="color_highlight">#FBBF24</color>
+    <color name="color_on_highlight">#3A2500</color>
+
+    <color name="color_text_primary">#0F172A</color>
+    <color name="color_text_secondary">#475569</color>
+    <color name="color_outline_interactive">#005C85</color>
+
+    <color name="color_error">#B3261E</color>
+    <color name="color_on_error">#FFFFFF</color>
+    <color name="color_transparent">#00000000</color>
+</resources>
